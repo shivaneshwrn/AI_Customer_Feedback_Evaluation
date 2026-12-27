@@ -1,0 +1,9 @@
+feedback_id,feedback,expected_sentiment,expected_category
+1,My order arrived two days late.,Negative,Delivery
+2,The product quality is excellent.,Positive,Product Quality
+3,I was charged twice for my purchase.,Negative,Payment
+4,I want a refund for my damaged product.,Negative,Refund
+5,The delivery was very fast.,Positive,Delivery
+6,The product stopped working after one day.,Negative,Product Quality
+7,My refund has not been processed.,Negative,Refund
+8,The payment process was smooth.,Positive,Payment
